@@ -176,8 +176,10 @@
    "origen": "negocios-sv · episodio 01",
    "foto": "oportunidades/negocios-sv-ep01-1.jpg",
    "clave": "negocios-sv-ep01-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agua, cisternas y saneamiento rural",
@@ -191,8 +193,10 @@
    "origen": "negocios-sv · episodio 01",
    "foto": "oportunidades/negocios-sv-ep01-2.jpg",
    "clave": "negocios-sv-ep01-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agua, cisternas y saneamiento rural",
@@ -206,8 +210,10 @@
    "origen": "negocios-sv · episodio 01",
    "foto": "oportunidades/negocios-sv-ep01-3.jpg",
    "clave": "negocios-sv-ep01-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agua, cisternas y saneamiento rural",
@@ -221,8 +227,10 @@
    "origen": "negocios-sv · episodio 01",
    "foto": "oportunidades/negocios-sv-ep01-4.jpg",
    "clave": "negocios-sv-ep01-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agua, cisternas y saneamiento rural",
@@ -236,8 +244,10 @@
    "origen": "negocios-sv · episodio 01",
    "foto": "oportunidades/negocios-sv-ep01-5.jpg",
    "clave": "negocios-sv-ep01-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Turismo de surf y costa",
@@ -251,8 +261,10 @@
    "origen": "negocios-sv · episodio 02",
    "foto": "oportunidades/negocios-sv-ep02-1.jpg",
    "clave": "negocios-sv-ep02-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Turismo de surf y costa",
@@ -266,8 +278,10 @@
    "origen": "negocios-sv · episodio 02",
    "foto": "oportunidades/negocios-sv-ep02-2.jpg",
    "clave": "negocios-sv-ep02-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Turismo de surf y costa",
@@ -281,8 +295,10 @@
    "origen": "negocios-sv · episodio 02",
    "foto": "oportunidades/negocios-sv-ep02-3.jpg",
    "clave": "negocios-sv-ep02-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Turismo de surf y costa",
@@ -296,8 +312,10 @@
    "origen": "negocios-sv · episodio 02",
    "foto": "oportunidades/negocios-sv-ep02-4.jpg",
    "clave": "negocios-sv-ep02-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Turismo de surf y costa",
@@ -311,8 +329,10 @@
    "origen": "negocios-sv · episodio 02",
    "foto": "oportunidades/negocios-sv-ep02-5.jpg",
    "clave": "negocios-sv-ep02-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Logística y última milla",
@@ -326,8 +346,10 @@
    "origen": "negocios-sv · episodio 03",
    "foto": "oportunidades/negocios-sv-ep03-1.jpg",
    "clave": "negocios-sv-ep03-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Logística y última milla",
@@ -341,8 +363,10 @@
    "origen": "negocios-sv · episodio 03",
    "foto": "oportunidades/negocios-sv-ep03-2.jpg",
    "clave": "negocios-sv-ep03-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Logística y última milla",
@@ -356,8 +380,10 @@
    "origen": "negocios-sv · episodio 03",
    "foto": "oportunidades/negocios-sv-ep03-3.jpg",
    "clave": "negocios-sv-ep03-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Logística y última milla",
@@ -371,8 +397,10 @@
    "origen": "negocios-sv · episodio 03",
    "foto": "oportunidades/negocios-sv-ep03-4.jpg",
    "clave": "negocios-sv-ep03-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Logística y última milla",
@@ -386,8 +414,10 @@
    "origen": "negocios-sv · episodio 03",
    "foto": "oportunidades/negocios-sv-ep03-5.jpg",
    "clave": "negocios-sv-ep03-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Remesas y diáspora",
@@ -401,8 +431,10 @@
    "origen": "negocios-sv · episodio 04",
    "foto": "oportunidades/negocios-sv-ep04-1.jpg",
    "clave": "negocios-sv-ep04-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Remesas y diáspora",
@@ -416,8 +448,10 @@
    "origen": "negocios-sv · episodio 04",
    "foto": "oportunidades/negocios-sv-ep04-2.jpg",
    "clave": "negocios-sv-ep04-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Remesas y diáspora",
@@ -431,8 +465,10 @@
    "origen": "negocios-sv · episodio 04",
    "foto": "oportunidades/negocios-sv-ep04-3.jpg",
    "clave": "negocios-sv-ep04-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Remesas y diáspora",
@@ -446,8 +482,10 @@
    "origen": "negocios-sv · episodio 04",
    "foto": "oportunidades/negocios-sv-ep04-4.jpg",
    "clave": "negocios-sv-ep04-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Remesas y diáspora",
@@ -461,8 +499,10 @@
    "origen": "negocios-sv · episodio 04",
    "foto": "oportunidades/negocios-sv-ep04-5.jpg",
    "clave": "negocios-sv-ep04-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Café de especialidad",
@@ -476,8 +516,10 @@
    "origen": "negocios-sv · episodio 05",
    "foto": "oportunidades/negocios-sv-ep05-1.jpg",
    "clave": "negocios-sv-ep05-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Café de especialidad",
@@ -491,8 +533,10 @@
    "origen": "negocios-sv · episodio 05",
    "foto": "oportunidades/negocios-sv-ep05-2.jpg",
    "clave": "negocios-sv-ep05-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Café de especialidad",
@@ -506,8 +550,10 @@
    "origen": "negocios-sv · episodio 05",
    "foto": "oportunidades/negocios-sv-ep05-3.jpg",
    "clave": "negocios-sv-ep05-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Café de especialidad",
@@ -521,8 +567,10 @@
    "origen": "negocios-sv · episodio 05",
    "foto": "oportunidades/negocios-sv-ep05-4.jpg",
    "clave": "negocios-sv-ep05-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Café de especialidad",
@@ -536,8 +584,10 @@
    "origen": "negocios-sv · episodio 05",
    "foto": "oportunidades/negocios-sv-ep05-5.jpg",
    "clave": "negocios-sv-ep05-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agroindustria local: añil, bálsamo y cacao",
@@ -551,8 +601,10 @@
    "origen": "negocios-sv · episodio 06",
    "foto": "oportunidades/negocios-sv-ep06-1.jpg",
    "clave": "negocios-sv-ep06-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agroindustria local: añil, bálsamo y cacao",
@@ -566,8 +618,10 @@
    "origen": "negocios-sv · episodio 06",
    "foto": "oportunidades/negocios-sv-ep06-2.jpg",
    "clave": "negocios-sv-ep06-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agroindustria local: añil, bálsamo y cacao",
@@ -581,8 +635,10 @@
    "origen": "negocios-sv · episodio 06",
    "foto": "oportunidades/negocios-sv-ep06-3.jpg",
    "clave": "negocios-sv-ep06-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agroindustria local: añil, bálsamo y cacao",
@@ -596,8 +652,10 @@
    "origen": "negocios-sv · episodio 06",
    "foto": "oportunidades/negocios-sv-ep06-4.jpg",
    "clave": "negocios-sv-ep06-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agroindustria local: añil, bálsamo y cacao",
@@ -611,8 +669,10 @@
    "origen": "negocios-sv · episodio 06",
    "foto": "oportunidades/negocios-sv-ep06-5.jpg",
    "clave": "negocios-sv-ep06-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Adulto mayor y cuidado",
@@ -626,8 +686,10 @@
    "origen": "negocios-sv · episodio 07",
    "foto": "oportunidades/negocios-sv-ep07-1.jpg",
    "clave": "negocios-sv-ep07-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Adulto mayor y cuidado",
@@ -641,8 +703,10 @@
    "origen": "negocios-sv · episodio 07",
    "foto": "oportunidades/negocios-sv-ep07-2.jpg",
    "clave": "negocios-sv-ep07-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Adulto mayor y cuidado",
@@ -656,8 +720,10 @@
    "origen": "negocios-sv · episodio 07",
    "foto": "oportunidades/negocios-sv-ep07-3.jpg",
    "clave": "negocios-sv-ep07-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Adulto mayor y cuidado",
@@ -671,8 +737,10 @@
    "origen": "negocios-sv · episodio 07",
    "foto": "oportunidades/negocios-sv-ep07-4.jpg",
    "clave": "negocios-sv-ep07-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Adulto mayor y cuidado",
@@ -686,8 +754,10 @@
    "origen": "negocios-sv · episodio 07",
    "foto": "oportunidades/negocios-sv-ep07-5.jpg",
    "clave": "negocios-sv-ep07-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Automotriz y flotas",
@@ -701,8 +771,10 @@
    "origen": "negocios-sv · episodio 08",
    "foto": "oportunidades/negocios-sv-ep08-1.jpg",
    "clave": "negocios-sv-ep08-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Automotriz y flotas",
@@ -716,8 +788,10 @@
    "origen": "negocios-sv · episodio 08",
    "foto": "oportunidades/negocios-sv-ep08-2.jpg",
    "clave": "negocios-sv-ep08-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Automotriz y flotas",
@@ -731,8 +805,10 @@
    "origen": "negocios-sv · episodio 08",
    "foto": "oportunidades/negocios-sv-ep08-3.jpg",
    "clave": "negocios-sv-ep08-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Automotriz y flotas",
@@ -746,8 +822,10 @@
    "origen": "negocios-sv · episodio 08",
    "foto": "oportunidades/negocios-sv-ep08-4.jpg",
    "clave": "negocios-sv-ep08-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Automotriz y flotas",
@@ -761,8 +839,10 @@
    "origen": "negocios-sv · episodio 08",
    "foto": "oportunidades/negocios-sv-ep08-5.jpg",
    "clave": "negocios-sv-ep08-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Construcción y mantenimiento",
@@ -776,8 +856,10 @@
    "origen": "negocios-sv · episodio 09",
    "foto": "oportunidades/negocios-sv-ep09-1.jpg",
    "clave": "negocios-sv-ep09-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Construcción y mantenimiento",
@@ -791,8 +873,10 @@
    "origen": "negocios-sv · episodio 09",
    "foto": "oportunidades/negocios-sv-ep09-2.jpg",
    "clave": "negocios-sv-ep09-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Construcción y mantenimiento",
@@ -806,8 +890,10 @@
    "origen": "negocios-sv · episodio 09",
    "foto": "oportunidades/negocios-sv-ep09-3.jpg",
    "clave": "negocios-sv-ep09-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Construcción y mantenimiento",
@@ -821,8 +907,10 @@
    "origen": "negocios-sv · episodio 09",
    "foto": "oportunidades/negocios-sv-ep09-4.jpg",
    "clave": "negocios-sv-ep09-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Construcción y mantenimiento",
@@ -836,8 +924,10 @@
    "origen": "negocios-sv · episodio 09",
    "foto": "oportunidades/negocios-sv-ep09-5.jpg",
    "clave": "negocios-sv-ep09-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Energía solar y eficiencia",
@@ -851,8 +941,10 @@
    "origen": "negocios-sv · episodio 10",
    "foto": "oportunidades/negocios-sv-ep10-1.jpg",
    "clave": "negocios-sv-ep10-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Energía solar y eficiencia",
@@ -866,8 +958,10 @@
    "origen": "negocios-sv · episodio 10",
    "foto": "oportunidades/negocios-sv-ep10-2.jpg",
    "clave": "negocios-sv-ep10-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Energía solar y eficiencia",
@@ -881,8 +975,10 @@
    "origen": "negocios-sv · episodio 10",
    "foto": "oportunidades/negocios-sv-ep10-3.jpg",
    "clave": "negocios-sv-ep10-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Energía solar y eficiencia",
@@ -896,8 +992,10 @@
    "origen": "negocios-sv · episodio 10",
    "foto": "oportunidades/negocios-sv-ep10-4.jpg",
    "clave": "negocios-sv-ep10-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Energía solar y eficiencia",
@@ -911,8 +1009,10 @@
    "origen": "negocios-sv · episodio 10",
    "foto": "oportunidades/negocios-sv-ep10-5.jpg",
    "clave": "negocios-sv-ep10-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tecnología para pymes",
@@ -926,8 +1026,10 @@
    "origen": "negocios-sv · episodio 11",
    "foto": "oportunidades/negocios-sv-ep11-1.jpg",
    "clave": "negocios-sv-ep11-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tecnología para pymes",
@@ -941,8 +1043,10 @@
    "origen": "negocios-sv · episodio 11",
    "foto": "oportunidades/negocios-sv-ep11-2.jpg",
    "clave": "negocios-sv-ep11-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tecnología para pymes",
@@ -956,8 +1060,10 @@
    "origen": "negocios-sv · episodio 11",
    "foto": "oportunidades/negocios-sv-ep11-3.jpg",
    "clave": "negocios-sv-ep11-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tecnología para pymes",
@@ -971,8 +1077,10 @@
    "origen": "negocios-sv · episodio 11",
    "foto": "oportunidades/negocios-sv-ep11-4.jpg",
    "clave": "negocios-sv-ep11-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tecnología para pymes",
@@ -986,8 +1094,10 @@
    "origen": "negocios-sv · episodio 11",
    "foto": "oportunidades/negocios-sv-ep11-5.jpg",
    "clave": "negocios-sv-ep11-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Educación y capacitación",
@@ -1001,8 +1111,10 @@
    "origen": "negocios-sv · episodio 12",
    "foto": "oportunidades/negocios-sv-ep12-1.jpg",
    "clave": "negocios-sv-ep12-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Educación y capacitación",
@@ -1016,8 +1128,10 @@
    "origen": "negocios-sv · episodio 12",
    "foto": "oportunidades/negocios-sv-ep12-2.jpg",
    "clave": "negocios-sv-ep12-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Educación y capacitación",
@@ -1031,8 +1145,10 @@
    "origen": "negocios-sv · episodio 12",
    "foto": "oportunidades/negocios-sv-ep12-3.jpg",
    "clave": "negocios-sv-ep12-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Educación y capacitación",
@@ -1046,8 +1162,10 @@
    "origen": "negocios-sv · episodio 12",
    "foto": "oportunidades/negocios-sv-ep12-4.jpg",
    "clave": "negocios-sv-ep12-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Educación y capacitación",
@@ -1061,8 +1179,10 @@
    "origen": "negocios-sv · episodio 12",
    "foto": "oportunidades/negocios-sv-ep12-5.jpg",
    "clave": "negocios-sv-ep12-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Salud y bienestar",
@@ -1076,8 +1196,10 @@
    "origen": "negocios-sv · episodio 13",
    "foto": "oportunidades/negocios-sv-ep13-1.jpg",
    "clave": "negocios-sv-ep13-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Salud y bienestar",
@@ -1091,8 +1213,10 @@
    "origen": "negocios-sv · episodio 13",
    "foto": "oportunidades/negocios-sv-ep13-2.jpg",
    "clave": "negocios-sv-ep13-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Salud y bienestar",
@@ -1106,8 +1230,10 @@
    "origen": "negocios-sv · episodio 13",
    "foto": "oportunidades/negocios-sv-ep13-3.jpg",
    "clave": "negocios-sv-ep13-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Salud y bienestar",
@@ -1121,8 +1247,10 @@
    "origen": "negocios-sv · episodio 13",
    "foto": "oportunidades/negocios-sv-ep13-4.jpg",
    "clave": "negocios-sv-ep13-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Salud y bienestar",
@@ -1136,8 +1264,10 @@
    "origen": "negocios-sv · episodio 13",
    "foto": "oportunidades/negocios-sv-ep13-5.jpg",
    "clave": "negocios-sv-ep13-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Belleza y estética",
@@ -1151,8 +1281,10 @@
    "origen": "negocios-sv · episodio 14",
    "foto": "oportunidades/negocios-sv-ep14-1.jpg",
    "clave": "negocios-sv-ep14-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Belleza y estética",
@@ -1166,8 +1298,10 @@
    "origen": "negocios-sv · episodio 14",
    "foto": "oportunidades/negocios-sv-ep14-2.jpg",
    "clave": "negocios-sv-ep14-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Belleza y estética",
@@ -1181,8 +1315,10 @@
    "origen": "negocios-sv · episodio 14",
    "foto": "oportunidades/negocios-sv-ep14-3.jpg",
    "clave": "negocios-sv-ep14-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Belleza y estética",
@@ -1196,8 +1332,10 @@
    "origen": "negocios-sv · episodio 14",
    "foto": "oportunidades/negocios-sv-ep14-4.jpg",
    "clave": "negocios-sv-ep14-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Belleza y estética",
@@ -1211,8 +1349,10 @@
    "origen": "negocios-sv · episodio 14",
    "foto": "oportunidades/negocios-sv-ep14-5.jpg",
    "clave": "negocios-sv-ep14-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mascotas y veterinaria",
@@ -1226,8 +1366,10 @@
    "origen": "negocios-sv · episodio 15",
    "foto": "oportunidades/negocios-sv-ep15-1.jpg",
    "clave": "negocios-sv-ep15-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mascotas y veterinaria",
@@ -1241,8 +1383,10 @@
    "origen": "negocios-sv · episodio 15",
    "foto": "oportunidades/negocios-sv-ep15-2.jpg",
    "clave": "negocios-sv-ep15-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mascotas y veterinaria",
@@ -1256,8 +1400,10 @@
    "origen": "negocios-sv · episodio 15",
    "foto": "oportunidades/negocios-sv-ep15-3.jpg",
    "clave": "negocios-sv-ep15-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mascotas y veterinaria",
@@ -1271,8 +1417,10 @@
    "origen": "negocios-sv · episodio 15",
    "foto": "oportunidades/negocios-sv-ep15-4.jpg",
    "clave": "negocios-sv-ep15-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mascotas y veterinaria",
@@ -1286,8 +1434,10 @@
    "origen": "negocios-sv · episodio 15",
    "foto": "oportunidades/negocios-sv-ep15-5.jpg",
    "clave": "negocios-sv-ep15-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Eventos y bodas destino",
@@ -1301,8 +1451,10 @@
    "origen": "negocios-sv · episodio 16",
    "foto": "oportunidades/negocios-sv-ep16-1.jpg",
    "clave": "negocios-sv-ep16-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Eventos y bodas destino",
@@ -1316,8 +1468,10 @@
    "origen": "negocios-sv · episodio 16",
    "foto": "oportunidades/negocios-sv-ep16-2.jpg",
    "clave": "negocios-sv-ep16-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Eventos y bodas destino",
@@ -1331,8 +1485,10 @@
    "origen": "negocios-sv · episodio 16",
    "foto": "oportunidades/negocios-sv-ep16-3.jpg",
    "clave": "negocios-sv-ep16-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Eventos y bodas destino",
@@ -1346,8 +1502,10 @@
    "origen": "negocios-sv · episodio 16",
    "foto": "oportunidades/negocios-sv-ep16-4.jpg",
    "clave": "negocios-sv-ep16-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Eventos y bodas destino",
@@ -1361,8 +1519,10 @@
    "origen": "negocios-sv · episodio 16",
    "foto": "oportunidades/negocios-sv-ep16-5.jpg",
    "clave": "negocios-sv-ep16-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Alimentos y bebidas artesanales",
@@ -1376,8 +1536,10 @@
    "origen": "negocios-sv · episodio 17",
    "foto": "oportunidades/negocios-sv-ep17-1.jpg",
    "clave": "negocios-sv-ep17-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Alimentos y bebidas artesanales",
@@ -1391,8 +1553,10 @@
    "origen": "negocios-sv · episodio 17",
    "foto": "oportunidades/negocios-sv-ep17-2.jpg",
    "clave": "negocios-sv-ep17-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Alimentos y bebidas artesanales",
@@ -1406,8 +1570,10 @@
    "origen": "negocios-sv · episodio 17",
    "foto": "oportunidades/negocios-sv-ep17-3.jpg",
    "clave": "negocios-sv-ep17-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Alimentos y bebidas artesanales",
@@ -1421,8 +1587,10 @@
    "origen": "negocios-sv · episodio 17",
    "foto": "oportunidades/negocios-sv-ep17-4.jpg",
    "clave": "negocios-sv-ep17-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Alimentos y bebidas artesanales",
@@ -1436,8 +1604,10 @@
    "origen": "negocios-sv · episodio 17",
    "foto": "oportunidades/negocios-sv-ep17-5.jpg",
    "clave": "negocios-sv-ep17-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Textil y confección pequeña",
@@ -1451,8 +1621,10 @@
    "origen": "negocios-sv · episodio 18",
    "foto": "oportunidades/negocios-sv-ep18-1.jpg",
    "clave": "negocios-sv-ep18-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Textil y confección pequeña",
@@ -1466,8 +1638,10 @@
    "origen": "negocios-sv · episodio 18",
    "foto": "oportunidades/negocios-sv-ep18-2.jpg",
    "clave": "negocios-sv-ep18-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Textil y confección pequeña",
@@ -1481,8 +1655,10 @@
    "origen": "negocios-sv · episodio 18",
    "foto": "oportunidades/negocios-sv-ep18-3.jpg",
    "clave": "negocios-sv-ep18-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Textil y confección pequeña",
@@ -1496,8 +1672,10 @@
    "origen": "negocios-sv · episodio 18",
    "foto": "oportunidades/negocios-sv-ep18-4.jpg",
    "clave": "negocios-sv-ep18-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Textil y confección pequeña",
@@ -1511,8 +1689,10 @@
    "origen": "negocios-sv · episodio 18",
    "foto": "oportunidades/negocios-sv-ep18-5.jpg",
    "clave": "negocios-sv-ep18-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Comercio de barrio y formalización",
@@ -1526,8 +1706,10 @@
    "origen": "negocios-sv · episodio 19",
    "foto": "oportunidades/negocios-sv-ep19-1.jpg",
    "clave": "negocios-sv-ep19-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Comercio de barrio y formalización",
@@ -1541,8 +1723,10 @@
    "origen": "negocios-sv · episodio 19",
    "foto": "oportunidades/negocios-sv-ep19-2.jpg",
    "clave": "negocios-sv-ep19-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Comercio de barrio y formalización",
@@ -1556,8 +1740,10 @@
    "origen": "negocios-sv · episodio 19",
    "foto": "oportunidades/negocios-sv-ep19-3.jpg",
    "clave": "negocios-sv-ep19-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Comercio de barrio y formalización",
@@ -1571,8 +1757,10 @@
    "origen": "negocios-sv · episodio 19",
    "foto": "oportunidades/negocios-sv-ep19-4.jpg",
    "clave": "negocios-sv-ep19-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Comercio de barrio y formalización",
@@ -1586,8 +1774,10 @@
    "origen": "negocios-sv · episodio 19",
    "foto": "oportunidades/negocios-sv-ep19-5.jpg",
    "clave": "negocios-sv-ep19-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Seguridad y monitoreo",
@@ -1601,8 +1791,10 @@
    "origen": "negocios-sv · episodio 20",
    "foto": "oportunidades/negocios-sv-ep20-1.jpg",
    "clave": "negocios-sv-ep20-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Seguridad y monitoreo",
@@ -1616,8 +1808,10 @@
    "origen": "negocios-sv · episodio 20",
    "foto": "oportunidades/negocios-sv-ep20-2.jpg",
    "clave": "negocios-sv-ep20-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Seguridad y monitoreo",
@@ -1631,8 +1825,10 @@
    "origen": "negocios-sv · episodio 20",
    "foto": "oportunidades/negocios-sv-ep20-3.jpg",
    "clave": "negocios-sv-ep20-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Seguridad y monitoreo",
@@ -1646,8 +1842,10 @@
    "origen": "negocios-sv · episodio 20",
    "foto": "oportunidades/negocios-sv-ep20-4.jpg",
    "clave": "negocios-sv-ep20-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Seguridad y monitoreo",
@@ -1661,8 +1859,10 @@
    "origen": "negocios-sv · episodio 20",
    "foto": "oportunidades/negocios-sv-ep20-5.jpg",
    "clave": "negocios-sv-ep20-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Limpieza especializada",
@@ -1676,8 +1876,10 @@
    "origen": "negocios-sv · episodio 21",
    "foto": "oportunidades/negocios-sv-ep21-1.jpg",
    "clave": "negocios-sv-ep21-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Limpieza especializada",
@@ -1691,8 +1893,10 @@
    "origen": "negocios-sv · episodio 21",
    "foto": "oportunidades/negocios-sv-ep21-2.jpg",
    "clave": "negocios-sv-ep21-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Limpieza especializada",
@@ -1706,8 +1910,10 @@
    "origen": "negocios-sv · episodio 21",
    "foto": "oportunidades/negocios-sv-ep21-3.jpg",
    "clave": "negocios-sv-ep21-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Limpieza especializada",
@@ -1721,8 +1927,10 @@
    "origen": "negocios-sv · episodio 21",
    "foto": "oportunidades/negocios-sv-ep21-4.jpg",
    "clave": "negocios-sv-ep21-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Limpieza especializada",
@@ -1736,8 +1944,10 @@
    "origen": "negocios-sv · episodio 21",
    "foto": "oportunidades/negocios-sv-ep21-5.jpg",
    "clave": "negocios-sv-ep21-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios remotos y BPO",
@@ -1751,8 +1961,10 @@
    "origen": "negocios-sv · episodio 22",
    "foto": "oportunidades/negocios-sv-ep22-1.jpg",
    "clave": "negocios-sv-ep22-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios remotos y BPO",
@@ -1766,8 +1978,10 @@
    "origen": "negocios-sv · episodio 22",
    "foto": "oportunidades/negocios-sv-ep22-2.jpg",
    "clave": "negocios-sv-ep22-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios remotos y BPO",
@@ -1781,8 +1995,10 @@
    "origen": "negocios-sv · episodio 22",
    "foto": "oportunidades/negocios-sv-ep22-3.jpg",
    "clave": "negocios-sv-ep22-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios remotos y BPO",
@@ -1796,8 +2012,10 @@
    "origen": "negocios-sv · episodio 22",
    "foto": "oportunidades/negocios-sv-ep22-4.jpg",
    "clave": "negocios-sv-ep22-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios remotos y BPO",
@@ -1811,8 +2029,10 @@
    "origen": "negocios-sv · episodio 22",
    "foto": "oportunidades/negocios-sv-ep22-5.jpg",
    "clave": "negocios-sv-ep22-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Transporte y movilidad",
@@ -1826,8 +2046,10 @@
    "origen": "negocios-sv · episodio 23",
    "foto": "oportunidades/negocios-sv-ep23-1.jpg",
    "clave": "negocios-sv-ep23-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Transporte y movilidad",
@@ -1841,8 +2063,10 @@
    "origen": "negocios-sv · episodio 23",
    "foto": "oportunidades/negocios-sv-ep23-2.jpg",
    "clave": "negocios-sv-ep23-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Transporte y movilidad",
@@ -1856,8 +2080,10 @@
    "origen": "negocios-sv · episodio 23",
    "foto": "oportunidades/negocios-sv-ep23-3.jpg",
    "clave": "negocios-sv-ep23-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Transporte y movilidad",
@@ -1871,8 +2097,10 @@
    "origen": "negocios-sv · episodio 23",
    "foto": "oportunidades/negocios-sv-ep23-4.jpg",
    "clave": "negocios-sv-ep23-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Transporte y movilidad",
@@ -1886,8 +2114,10 @@
    "origen": "negocios-sv · episodio 23",
    "foto": "oportunidades/negocios-sv-ep23-5.jpg",
    "clave": "negocios-sv-ep23-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mercados y digitalización municipal",
@@ -1901,8 +2131,10 @@
    "origen": "negocios-sv · episodio 24",
    "foto": "oportunidades/negocios-sv-ep24-1.jpg",
    "clave": "negocios-sv-ep24-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mercados y digitalización municipal",
@@ -1916,8 +2148,10 @@
    "origen": "negocios-sv · episodio 24",
    "foto": "oportunidades/negocios-sv-ep24-2.jpg",
    "clave": "negocios-sv-ep24-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mercados y digitalización municipal",
@@ -1931,8 +2165,10 @@
    "origen": "negocios-sv · episodio 24",
    "foto": "oportunidades/negocios-sv-ep24-3.jpg",
    "clave": "negocios-sv-ep24-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mercados y digitalización municipal",
@@ -1946,8 +2182,10 @@
    "origen": "negocios-sv · episodio 24",
    "foto": "oportunidades/negocios-sv-ep24-4.jpg",
    "clave": "negocios-sv-ep24-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mercados y digitalización municipal",
@@ -1961,8 +2199,10 @@
    "origen": "negocios-sv · episodio 24",
    "foto": "oportunidades/negocios-sv-ep24-5.jpg",
    "clave": "negocios-sv-ep24-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Pesca y acuicultura",
@@ -1976,8 +2216,10 @@
    "origen": "negocios-sv · episodio 25",
    "foto": "oportunidades/negocios-sv-ep25-1.jpg",
    "clave": "negocios-sv-ep25-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Pesca y acuicultura",
@@ -1991,8 +2233,10 @@
    "origen": "negocios-sv · episodio 25",
    "foto": "oportunidades/negocios-sv-ep25-2.jpg",
    "clave": "negocios-sv-ep25-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Pesca y acuicultura",
@@ -2006,8 +2250,10 @@
    "origen": "negocios-sv · episodio 25",
    "foto": "oportunidades/negocios-sv-ep25-3.jpg",
    "clave": "negocios-sv-ep25-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Pesca y acuicultura",
@@ -2021,8 +2267,10 @@
    "origen": "negocios-sv · episodio 25",
    "foto": "oportunidades/negocios-sv-ep25-4.jpg",
    "clave": "negocios-sv-ep25-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Pesca y acuicultura",
@@ -2036,8 +2284,10 @@
    "origen": "negocios-sv · episodio 25",
    "foto": "oportunidades/negocios-sv-ep25-5.jpg",
    "clave": "negocios-sv-ep25-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Reciclaje y economía circular",
@@ -2051,8 +2301,10 @@
    "origen": "negocios-sv · episodio 26",
    "foto": "oportunidades/negocios-sv-ep26-1.jpg",
    "clave": "negocios-sv-ep26-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Reciclaje y economía circular",
@@ -2066,8 +2318,10 @@
    "origen": "negocios-sv · episodio 26",
    "foto": "oportunidades/negocios-sv-ep26-2.jpg",
    "clave": "negocios-sv-ep26-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Reciclaje y economía circular",
@@ -2081,8 +2335,10 @@
    "origen": "negocios-sv · episodio 26",
    "foto": "oportunidades/negocios-sv-ep26-3.jpg",
    "clave": "negocios-sv-ep26-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Reciclaje y economía circular",
@@ -2096,8 +2352,10 @@
    "origen": "negocios-sv · episodio 26",
    "foto": "oportunidades/negocios-sv-ep26-4.jpg",
    "clave": "negocios-sv-ep26-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Reciclaje y economía circular",
@@ -2111,8 +2369,10 @@
    "origen": "negocios-sv · episodio 26",
    "foto": "oportunidades/negocios-sv-ep26-5.jpg",
    "clave": "negocios-sv-ep26-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Inmobiliaria y alquileres",
@@ -2126,8 +2386,10 @@
    "origen": "negocios-sv · episodio 27",
    "foto": "oportunidades/negocios-sv-ep27-1.jpg",
    "clave": "negocios-sv-ep27-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Inmobiliaria y alquileres",
@@ -2141,8 +2403,10 @@
    "origen": "negocios-sv · episodio 27",
    "foto": "oportunidades/negocios-sv-ep27-2.jpg",
    "clave": "negocios-sv-ep27-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Inmobiliaria y alquileres",
@@ -2156,8 +2420,10 @@
    "origen": "negocios-sv · episodio 27",
    "foto": "oportunidades/negocios-sv-ep27-3.jpg",
    "clave": "negocios-sv-ep27-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Inmobiliaria y alquileres",
@@ -2171,8 +2437,10 @@
    "origen": "negocios-sv · episodio 27",
    "foto": "oportunidades/negocios-sv-ep27-4.jpg",
    "clave": "negocios-sv-ep27-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Inmobiliaria y alquileres",
@@ -2186,8 +2454,10 @@
    "origen": "negocios-sv · episodio 27",
    "foto": "oportunidades/negocios-sv-ep27-5.jpg",
    "clave": "negocios-sv-ep27-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Contabilidad y trámites para pymes",
@@ -2201,8 +2471,10 @@
    "origen": "negocios-sv · episodio 28",
    "foto": "oportunidades/negocios-sv-ep28-1.jpg",
    "clave": "negocios-sv-ep28-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Contabilidad y trámites para pymes",
@@ -2216,8 +2488,10 @@
    "origen": "negocios-sv · episodio 28",
    "foto": "oportunidades/negocios-sv-ep28-2.jpg",
    "clave": "negocios-sv-ep28-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Contabilidad y trámites para pymes",
@@ -2231,8 +2505,10 @@
    "origen": "negocios-sv · episodio 28",
    "foto": "oportunidades/negocios-sv-ep28-3.jpg",
    "clave": "negocios-sv-ep28-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Contabilidad y trámites para pymes",
@@ -2246,8 +2522,10 @@
    "origen": "negocios-sv · episodio 28",
    "foto": "oportunidades/negocios-sv-ep28-4.jpg",
    "clave": "negocios-sv-ep28-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Contabilidad y trámites para pymes",
@@ -2261,8 +2539,10 @@
    "origen": "negocios-sv · episodio 28",
    "foto": "oportunidades/negocios-sv-ep28-5.jpg",
    "clave": "negocios-sv-ep28-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Niñez y primera infancia",
@@ -2276,8 +2556,10 @@
    "origen": "negocios-sv · episodio 29",
    "foto": "oportunidades/negocios-sv-ep29-1.jpg",
    "clave": "negocios-sv-ep29-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Niñez y primera infancia",
@@ -2291,8 +2573,10 @@
    "origen": "negocios-sv · episodio 29",
    "foto": "oportunidades/negocios-sv-ep29-2.jpg",
    "clave": "negocios-sv-ep29-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Niñez y primera infancia",
@@ -2306,8 +2590,10 @@
    "origen": "negocios-sv · episodio 29",
    "foto": "oportunidades/negocios-sv-ep29-3.jpg",
    "clave": "negocios-sv-ep29-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Niñez y primera infancia",
@@ -2321,8 +2607,10 @@
    "origen": "negocios-sv · episodio 29",
    "foto": "oportunidades/negocios-sv-ep29-4.jpg",
    "clave": "negocios-sv-ep29-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Niñez y primera infancia",
@@ -2336,8 +2624,10 @@
    "origen": "negocios-sv · episodio 29",
    "foto": "oportunidades/negocios-sv-ep29-5.jpg",
    "clave": "negocios-sv-ep29-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tendencias del futuro próximo",
@@ -2351,8 +2641,10 @@
    "origen": "negocios-sv · episodio 30",
    "foto": "oportunidades/negocios-sv-ep30-1.jpg",
    "clave": "negocios-sv-ep30-1",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tendencias del futuro próximo",
@@ -2366,8 +2658,10 @@
    "origen": "negocios-sv · episodio 30",
    "foto": "oportunidades/negocios-sv-ep30-2.jpg",
    "clave": "negocios-sv-ep30-2",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tendencias del futuro próximo",
@@ -2381,8 +2675,10 @@
    "origen": "negocios-sv · episodio 30",
    "foto": "oportunidades/negocios-sv-ep30-3.jpg",
    "clave": "negocios-sv-ep30-3",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tendencias del futuro próximo",
@@ -2396,8 +2692,10 @@
    "origen": "negocios-sv · episodio 30",
    "foto": "oportunidades/negocios-sv-ep30-4.jpg",
    "clave": "negocios-sv-ep30-4",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tendencias del futuro próximo",
@@ -2411,8 +2709,10 @@
    "origen": "negocios-sv · episodio 30",
    "foto": "oportunidades/negocios-sv-ep30-5.jpg",
    "clave": "negocios-sv-ep30-5",
+   "vendido": false,
    "plan": null,
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   }
  ]
 }
